@@ -1,0 +1,62 @@
+{
+  "raw_rows": 37352,
+  "after_validity_filter_rows": 36823,
+  "duplicates_removed": 20519,
+  "final_unique_posts": 16304,
+  "unique_creators": 1421,
+  "creators_with_3plus_posts": 914,
+  "creators_with_5plus_posts": 690,
+  "creators_with_10plus_posts": 427,
+  "date_min": "2017-05-28",
+  "date_max": "2018-06-13",
+  "median_views": 205467,
+  "mean_views": 683349,
+  "median_engagement": 2006,
+  "median_engagement_rate": 0.00827,
+  "median_snapshot_age_hours": 60.1,
+  "missing_values_before_cleaning": {
+    "description": 561
+  },
+  "category_distribution": {
+    "Entertainment": 7546,
+    "News & Politics": 2505,
+    "People & Blogs": 1232,
+    "Music": 1213,
+    "Comedy": 1114,
+    "Education": 797,
+    "Film & Animation": 521,
+    "Howto & Style": 478,
+    "Sports": 347,
+    "Science & Technology": 300,
+    "Shows": 121,
+    "Nonprofits & Activism": 69,
+    "Autos & Vehicles": 34,
+    "Gaming": 20,
+    "Travel & Events": 4,
+    "Movies": 2,
+    "Pets & Animals": 1
+  },
+  "topic_distribution": {
+    "Entertainment & Cinema": 5571,
+    "News & Current Affairs": 3204,
+    "College & Education": 1903,
+    "Music & Dance": 1778,
+    "Comedy & Relatable": 1543,
+    "Tech & Gadgets": 855,
+    "Travel & Lifestyle": 440,
+    "Sports & Cricket": 356,
+    "Food & Cooking": 219,
+    "Fitness & Wellness": 214,
+    "Skincare & Beauty": 195,
+    "Autos & Bikes": 26
+  },
+  "anonymized": true,
+  "raw_channel_names_retained": false,
+  "disclosed_limitations": [
+    "Dataset covers historical YouTube India trending videos (selection bias toward posts that reached the trending tab).",
+    "Subscriber/follower counts are not included in the public CSV, so creator tiers and commercial INR pricing are explicitly labeled simulated assumptions.",
+    "Observed views/likes/comments represent cumulative counts at the trending snapshot (median snapshot age recorded), not instantaneous post-launch counts.",
+    "Shares and watch duration are unavailable in this public dataset.",
+    "Historical data dates from 2017\u20132018; platform formats (Shorts/Reels) and engagement norms have evolved since then."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "dataset_name": "Trending YouTube Video Statistics (CC0 Public Domain)",
+  "original_source": "Kaggle / datasnaek (Mitchell J.) via YouTube Data API v3",
+  "license": "CC0: Public Domain",
+  "region": "IN",
+  "download_url": "https://raw.githubusercontent.com/MayurDeshmukh10/youtube_analysis/master/INvideos.csv",
+  "category_source": "standard_youtube_data_api_v3_taxonomy",
+  "downloaded_at_utc": "2026-12-27T18:17:30.449730+00:00",
+  "csv_file": "INvideos.csv",
+  "csv_bytes": 59600439,
+  "csv_sha256": "008313f3feb80dc94cbd3112437dfc9b4ab6a5c7bd5c892ab3c85e6582137b29"
+}

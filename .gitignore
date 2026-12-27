@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Large raw data (reproducible via ml/preprocessing/download_data.py)
+ml/data/raw/*.csv
+ml/data/raw/*.parquet
+ml/data/raw/*.zip
+!ml/data/raw/.gitkeep
+!ml/data/raw/IN_category_id.json
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.vercel/
+frontend/next-env.d.ts
+*.tsbuildinfo
+
+# OS & IDE
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# Submission build output
+*.zip
