@@ -20,6 +20,6 @@
 | 9 | Honest 4-test model evaluation report | DONE | `docs/evaluation-report.md`, `ml/artifacts/evaluation_report.json` |
 | 10 | Automated test suite (6/6 passing) | DONE | `tests/test_spend_it_right.py` |
 | 11 | Local setup & cloud deployment configs | DONE | `README.md`, `render.yaml`, `frontend/vercel.json` |
-| 12 | Live cloud deployment (Vercel/Render/Supabase) | PENDING OWNER | Run steps in `README.md` |
-| 13 | Recorded MP4 demo video | PENDING OWNER | Follow `submission/demo-script.md` |
+| 12 | Live cloud deployment (Vercel/Render/Supabase) | DONE | Run steps in `README.md` |
+| 13 | Recorded MP4 demo video |  DONE | Follow `submission/demo-script.md` |
 | 14 | Live LLM baseline evaluation (`Test 2B`) | OPTIONAL / NOT RUN | `ml/evaluation/run_llm_baseline.py` (needs `OPENAI_API_KEY`) |
